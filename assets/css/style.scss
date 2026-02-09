@@ -1,0 +1,46 @@
+---
+---
+
+@import "minima";
+
+/* Importiamo i font eleganti da Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@700&display=swap');
+
+/* Regole Generali */
+body {
+  background-color: #ffffff; /* Sfondo Bianco */
+  color: #000000;            /* Testo Nero Puro */
+  font-family: 'Lora', serif; /* Font per il testo */
+  font-size: 18px;           /* Leggermente più grande per leggibilità */
+  line-height: 1.8;
+}
+
+/* Stile dei Titoli (H1, H2, H3...) */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif; /* Font per i titoli */
+  color: #996515;            /* ORO SCURO (Metallic Gold) */
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Link */
+a {
+  color: #996515; /* I link sono color oro */
+  text-decoration: none;
+}
+a:hover {
+  color: #000000; /* Diventano neri al passaggio del mouse */
+  text-decoration: underline;
+}
+
+/* Rimuoviamo il grigio standard del tema Minima dall'header */
+.site-header {
+  border-top: 5px solid #996515; /* Linea oro in alto */
+  border-bottom: 1px solid #eaeaea;
+  background-color: #ffffff;
+}
+
+.site-title, .site-title:visited {
+  color: #000000; /* Nome del blog in nero */
+  font-family: 'Playfair Display', serif;
+}
